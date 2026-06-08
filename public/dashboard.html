@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Dashboard</title>
+
+<style>
+
+body{
+background:#0d1117;
+color:white;
+font-family:Arial;
+text-align:center;
+padding-top:100px;
+}
+
+h1{
+font-size:50px;
+}
+
+button{
+
+padding:15px 30px;
+
+border:none;
+
+background:cyan;
+
+cursor:pointer;
+
+border-radius:10px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Welcome To AI Video Dubber</h1>
+
+<h2 id="user"></h2>
+
+<button onclick="logout()">
+Logout
+</button>
+
+<script>
+
+document.getElementById("user")
+.innerHTML=
+localStorage.getItem("username");
+
+function logout(){
+
+localStorage.clear();
+
+window.location.href="index.html";
+
+}
+
+</script>
+
+</body>
+</html>
